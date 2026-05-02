@@ -1,0 +1,11 @@
+# Never commit Google Cloud keys or other secrets
+credentials/
+
+# .NET build output
+**/bin/
+**/obj/
+
+# Python
+__pycache__/
+*.pyc
+.env
